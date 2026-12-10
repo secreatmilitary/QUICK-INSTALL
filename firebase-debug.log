@@ -1,0 +1,108 @@
+[debug] [2026-12-09T16:22:07.725Z] ----------------------------------------------------------------------
+[debug] [2026-12-09T16:22:07.731Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\🤑_BLESS_ING_🤑\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\bin\firebase.js deploy --only hosting --debug
+[debug] [2026-12-09T16:22:07.732Z] CLI Version:   15.38.1
+[debug] [2026-12-09T16:22:07.733Z] Platform:      win32
+[debug] [2026-12-09T16:22:07.734Z] Node Version:  v26.14.0
+[debug] [2026-12-09T16:22:07.735Z] Detected Agent: unknown
+[debug] [2026-12-09T16:22:07.736Z] Time:          Wed Dec 09 2026 18:22:07 GMT+0200 (South Africa Standard Time)
+[debug] [2026-12-09T16:22:07.736Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-09T16:22:13.412Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-09T16:22:13.414Z] > authorizing via signed-in user (secreatmilitary@gmail.com)
+[debug] [2026-12-09T16:22:13.414Z] [iam] checking project quick-install-17059 for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-12-09T16:22:13.436Z] Checked if tokens are valid: true, expires at: 1796836188868
+[debug] [2026-12-09T16:22:13.437Z] Checked if tokens are valid: true, expires at: 1796836188868
+[debug] [2026-12-09T16:22:13.439Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/quick-install-17059:testIamPermissions [none]
+[debug] [2026-12-09T16:22:13.442Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/quick-install-17059:testIamPermissions  x-goog-user-project=quick-install-17059
+[debug] [2026-12-09T16:22:13.444Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/quick-install-17059:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-12-09T16:22:16.671Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/quick-install-17059:testIamPermissions 200
+[debug] [2026-12-09T16:22:16.673Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/quick-install-17059:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-12-09T16:22:16.688Z] Checked if tokens are valid: true, expires at: 1796836188868
+[debug] [2026-12-09T16:22:16.689Z] Checked if tokens are valid: true, expires at: 1796836188868
+[debug] [2026-12-09T16:22:16.691Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/quick-install-17059 [none]
+[debug] [2026-12-09T16:22:21.938Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/quick-install-17059 200
+[debug] [2026-12-09T16:22:21.939Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/quick-install-17059 {"projectId":"quick-install-17059","projectNumber":"322113008136","displayName":"QUICK INSTALL Website","name":"projects/quick-install-17059","resources":{"hostingSite":"quick-install-17059"},"state":"ACTIVE","labels":{"firebase":"enabled"},"etag":"1_7f33dc20-8f77-499f-8f0b-7c4ace4ee331"}
+[info] 
+[info] === Deploying to 'quick-install-17059'...
+[info] 
+[info] i  deploying hosting 
+[debug] [2026-12-09T16:22:21.962Z] Checked if tokens are valid: true, expires at: 1796836188868
+[debug] [2026-12-09T16:22:21.966Z] Checked if tokens are valid: true, expires at: 1796836188868
+[debug] [2026-12-09T16:22:21.968Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/quick-install-17059/sites/quick-install-17059 [none]
+[debug] [2026-12-09T16:22:27.607Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/quick-install-17059/sites/quick-install-17059 200
+[debug] [2026-12-09T16:22:27.610Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/quick-install-17059/sites/quick-install-17059 {"name":"projects/quick-install-17059/sites/quick-install-17059","defaultUrl":"https://quick-install-17059.web.app","appId":"1:322113008136:web:abb18eb706d03f1c8c97bd","type":"DEFAULT_SITE"}
+[debug] [2026-12-09T16:22:27.618Z] Checked if tokens are valid: true, expires at: 1796836188868
+[debug] [2026-12-09T16:22:27.619Z] Checked if tokens are valid: true, expires at: 1796836188868
+[debug] [2026-12-09T16:22:27.621Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/quick-install-17059/sites/quick-install-17059/versions [none]
+[debug] [2026-12-09T16:22:27.622Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/quick-install-17059/sites/quick-install-17059/versions {"status":"CREATED","labels":{"deployment-tool":"cli-firebase"}}
+[debug] [2026-12-09T16:22:29.617Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/quick-install-17059/sites/quick-install-17059/versions 200
+[debug] [2026-12-09T16:22:29.619Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/quick-install-17059/sites/quick-install-17059/versions {"name":"projects/quick-install-17059/sites/quick-install-17059/versions/6bfe40cedd01300e","status":"CREATED","config":{},"labels":{"deployment-tool":"cli-firebase"}}
+[info] i  hosting[quick-install-17059]: beginning deploy... 
+[info] i  hosting[quick-install-17059]: found 82 files in . 
+[debug] [2026-12-09T16:22:29.859Z] [hosting] uploading with 200 concurrency
+[debug] [2026-12-09T16:22:29.868Z] Checked if tokens are valid: true, expires at: 1796836188868
+[debug] [2026-12-09T16:22:29.869Z] Checked if tokens are valid: true, expires at: 1796836188868
+[debug] [2026-12-09T16:22:29.876Z] [hosting] hash cache [] stored for 82 files
+[debug] [2026-12-09T16:22:29.879Z] [hosting][hash queue][FINAL] {"max":4,"min":0,"avg":0.9257889190487152,"active":0,"complete":82,"success":82,"errored":0,"retried":0,"total":82,"elapsed":17}
+[debug] [2026-12-09T16:22:29.880Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/quick-install-17059/sites/quick-install-17059/versions/6bfe40cedd01300e:populateFiles [none]
+[debug] [2026-12-09T16:22:29.886Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/quick-install-17059/sites/quick-install-17059/versions/6bfe40cedd01300e:populateFiles {"files":{"/style.css":"40905f5e4216b9d1398851aa267e882e60b4e3894551be213ec528fb0165e419","/storage.rules":"b2147b58ad6b0b3e20d2de41fb55840d33c55b06293c9dc9b944dd73caf086f0","/service-worker.js":"a605d5daef2e6aaac5c3af299db48569ba439733b34d05f98dcf549defc2d1ad","/script.js":"8c4f0e36235237620efdc3e73c1d1e54066c36f10bb4aea645e9ad5bf72adcef","/pwa-install.js":"8e4e60e817f7f6a785a74b2012ca0f5643c5a687064f2698d96f1c80461b1ca2","/manifest.webmanifest":"9b90b820c5bb2824a34b1ba5107eaecc9439cbb522af8efa6a89f2dab6fbe641","/logo.png":"5fa588b45db2ba53dbac24a5332504fca9fc81c99801df36f1f4af47fdcc3435","/index.html":"844bd4486330d5abbcfc8ba23c017b0288ea375422144b07a77cd13ca3782e51","/icon-512.png":"61930ca51decda09d4f7dedaee2ddeb1d0a8d6c7133b01d5cbbac9a913b00acd","/icon-192.png":"8e12e772cafb426cd3865ec8e9c5bacecb9a266209f6d225b57efe3f66e14bb6","/firestore.rules":"b1c8f7eb6279e6a61b4cdc91297283a053ca17f9c12a81d687c6527f05c7ae2c","/firebase-config.js":"e56afa277e3505e8e12a5262ea3ccae5c09246a7c7b2301e575024c8db69f6ff","/admin.js":"0fbdd939f418879f743f925b62b867cab77e104f27e34994b0a6edf246dc84ea","/admin.html":"56754c00eac7d1fae2d1c016e49ba048d44565822c6b3b031f58582590529597","/QUICK-INSTALL/style.css":"40905f5e4216b9d1398851aa267e882e60b4e3894551be213ec528fb0165e419","/QUICK-INSTALL/storage.rules":"b2147b58ad6b0b3e20d2de41fb55840d33c55b06293c9dc9b944dd73caf086f0","/QUICK-INSTALL/service-worker.js":"a605d5daef2e6aaac5c3af299db48569ba439733b34d05f98dcf549defc2d1ad","/QUICK-INSTALL/script.js":"8c4f0e36235237620efdc3e73c1d1e54066c36f10bb4aea645e9ad5bf72adcef","/QUICK-INSTALL/README.txt":"5f6ca4fdc68002e8881ba74a619db3186cb2c25c9ec0afb337bd5d06bc62c96f","/QUICK-INSTALL/pwa-install.js":"8e4e60e817f7f6a785a74b2012ca0f5643c5a687064f2698d96f1c80461b1ca2","/QUICK-INSTALL/manifest.webmanifest":"9b90b820c5bb2824a34b1ba5107eaecc9439cbb522af8efa6a89f2dab6fbe641","/QUICK-INSTALL/logo.png":"5fa588b45db2ba53dbac24a5332504fca9fc81c99801df36f1f4af47fdcc3435","/QUICK-INSTALL/index.html":"844bd4486330d5abbcfc8ba23c017b0288ea375422144b07a77cd13ca3782e51","/QUICK-INSTALL/icon-512.png":"61930ca51decda09d4f7dedaee2ddeb1d0a8d6c7133b01d5cbbac9a913b00acd","/QUICK-INSTALL/icon-192.png":"8e12e772cafb426cd3865ec8e9c5bacecb9a266209f6d225b57efe3f66e14bb6","/QUICK-INSTALL/firestore.rules":"b1c8f7eb6279e6a61b4cdc91297283a053ca17f9c12a81d687c6527f05c7ae2c","/QUICK-INSTALL/firebase.json":"f96faf033e97419eaac41bfc0db10088fcf365c0541cba2b076d12d46dde72b1","/QUICK-INSTALL/firebase-config.js":"e56afa277e3505e8e12a5262ea3ccae5c09246a7c7b2301e575024c8db69f6ff","/QUICK-INSTALL/admin.js":"0fbdd939f418879f743f925b62b867cab77e104f27e34994b0a6edf246dc84ea","/QUICK-INSTALL/admin.html":"56754c00eac7d1fae2d1c016e49ba048d44565822c6b3b031f58582590529597","/QUICK-INSTALL/images/wifi-network-setup.webp":"19f72c81bb50e9715771295e2d2eb6513b6712ec51490ac2a7839eaeefaf3218","/QUICK-INSTALL/images/router-before.png":"8b94f9a2c73135fc9a85fc84951bfffe9af7b3e78e3ea2ca5a0f607a9c33c194","/QUICK-INSTALL/images/router-after.png":"1807682b3e28dac4ae1082e389c2e7f93e7202a141ec3a2bc85e3d935cb8aa61","/QUICK-INSTALL/images/pc-before.png":"f6da0b5f1a3082f7249e21e8368824f15af23f771607e762152eab7a60959f8d","/QUICK-INSTALL/images/pc-after.png":"44c8f31fdd9b40eb9d740aed01827f1f3f6120bd56da868b33311ddda16ffcff","/QUICK-INSTALL/images/computer-upgrade-repair.webp":"de40d1db56c93f1ff3a0457de3501dbd29ba0e7e353dffc976d7a3ce425f422a","/QUICK-INSTALL/images/cctv-installation.webp":"773ccc801d05995dcf39ed7ec11723c7d1c5b55829a89e136aab0ac284b43fe6","/QUICK-INSTALL/functions/package.json":"2b11a69db92c95addc68f7ce97908c32d64da7bee5120c1896c116af5a27b675","/QUICK-INSTALL/functions/index.js":"18ce7414ebb5d8fb7b3c7c9a4b51b68516b882cd3869897ef4c43e3b777f56d4","/QUICK-INSTALL/.git/packed-refs":"2fd5a0db50930d1a66c9ea0da4dbbbb759e05e2c5ebd64302c460fa1595a1046","/QUICK-INSTALL/.git/index":"6b0731c83a351dba442d909bcce67c19b775a5e3e42b9a98a8957d893ff1a9c7","/QUICK-INSTALL/.git/HEAD":"9191d8db3ee48badb49aa2f44d2e030b6afa030f7805cfb8ec43931772fce6b2","/QUICK-INSTALL/.git/description":"82406efccfbaa0195ef86e8c8aa8fc71d38fb93a6aa0fbd00d90629d3bbe2342","/QUICK-INSTALL/.git/config":"7d0d44d0f4c8722b91938c54812fd64d4bdcc32c8ea150d9a38893f87b1656a5","/QUICK-INSTALL/.git/refs/remotes/origin/HEAD":"a7a4d2956ff9b23a0c08291cd244aa8f96c1f10b8b0f6c6a180c1993523104c5","/QUICK-INSTALL/.git/refs/heads/master":"661fe6ca602e9b234e48a6ec01add970d43a9c41f86ff6b2b1929009c06a8aa4","/QUICK-INSTALL/.git/objects/pack/pack-94dcb94b8cebe10f20dea01c9ef15767a1b13a96.rev":"802adeb70d5696a218b49bda95cc81798c0c5438843b4bbf5387e93e888688d2","/QUICK-INSTALL/.git/objects/pack/pack-94dcb94b8cebe10f20dea01c9ef15767a1b13a96.pack":"2c94186fa1d8f4689033e8b0fc15044f32469c6d2bcf5fddfe5cef8822595a16","/QUICK-INSTALL/.git/objects/pack/pack-94dcb94b8cebe10f20dea01c9ef15767a1b13a96.idx":"72b8818c29d5a62d16578e80163d7e0fd095c3329edd75d12af36162270f0f89","/QUICK-INSTALL/.git/objects/fc/a6d5ed177414e1defb277771b48949c4636e87":"ad0753622a59243ed295c2cf1373fc5a55f67440e1672f3176781e0928752a46","/QUICK-INSTALL/.git/objects/e1/7b6baf78b6bc37028e3b701e24937a240d0c01":"ad044e0e97e3a844d66cc62e5d997fd60a2282d7379927bf093a326448f387e8","/QUICK-INSTALL/.git/objects/aa/3084412583add6ae31b1c6efb22ce9f651af50":"89c9f8d37175aa9686eb4e211905fe246690315ede0196b9f4a5c835ec4edd11","/QUICK-INSTALL/.git/objects/7c/4eaf10132a06d64928b741ff38eb25441317c2":"35f3d31df0b32aadd508ace9107f6eff548c9626f196c1dc15399193c8e3a043","/QUICK-INSTALL/.git/objects/67/25ac717e9214b526ae277669de2d6a7fafe673":"25f7897c69a3ad397e3974cc61a8f5fa8e7f3386a1ea9505096361f3300c3450","/QUICK-INSTALL/.git/objects/51/d655917839deac910340bc4d70996284a7d052":"ee776bba5f15a9f5f63d8e4325166c7c9a073ecb5ec6c6aa9cf6671e44a2837e","/QUICK-INSTALL/.git/objects/4d/3549c64c1da334562aca6bbce222548a9170e0":"55d26a81c9e387346814632d0b7d632f2485d09bc0c97031ac4bae34cf65977d","/QUICK-INSTALL/.git/objects/3b/bfbfd989e7429f8f76e092d02199126dbff34a":"247c82d6399812fdd20769bea80df3ab6d6080d1f1e31f6920989daab2ce4138","/QUICK-INSTALL/.git/logs/HEAD":"abd7363d542cc82aa506a2533be4fa9a17a8c508dd74666a09d9129255070890","/QUICK-INSTALL/.git/logs/refs/remotes/origin/HEAD":"abd7363d542cc82aa506a2533be4fa9a17a8c508dd74666a09d9129255070890","/QUICK-INSTALL/.git/logs/refs/heads/master":"abd7363d542cc82aa506a2533be4fa9a17a8c508dd74666a09d9129255070890","/QUICK-INSTALL/.git/info/exclude":"994a83b0bd13a31e35114caf18e8b7fcff4253406797d657aa1d9ea64c7b721d","/QUICK-INSTALL/.git/hooks/update.sample":"a022fa3ca5c3a9dffa3c09dc035866a2c4e6e935a372724aabba8dd6a5639fee","/QUICK-INSTALL/.git/hooks/sendemail-validate.sample":"5179ae7bdd72e97e2d9cdbfcec1e72434f42f7f5748665239355f08badcbbee7","/QUICK-INSTALL/.git/hooks/push-to-checkout.sample":"b686f0c3faae36d5e3110bd8933f861039094c0a996e5c55c3a776a209ca119b","/QUICK-INSTALL/.git/hooks/prepare-commit-msg.sample":"da47e5ee9571edfcb45598d9e1ed424dc30a87011c99c5d205015bbc8cfe16cc","/QUICK-INSTALL/.git/hooks/pre-receive.sample":"518430951f2c7182a5fc07191f43236719c64a5244e0ac82131ea92dbe4a2f67","/QUICK-INSTALL/.git/hooks/pre-rebase.sample":"4c12afd92c797d205ded918d4da7fff21f264e3347ccfe1f718df372100dea0e","/QUICK-INSTALL/.git/hooks/pre-push.sample":"661c005b1ebf95bb520578d7421bf511e0d91ecac507fc1818ee60c2e3127f64","/QUICK-INSTALL/.git/hooks/pre-merge-commit.sample":"08d54483ffa10c472d4b5bf54e637a763a905f6909af1491ad4ca8a19241496c","/QUICK-INSTALL/.git/hooks/pre-commit.sample":"0dc110f82f15687bb7daae0e09828a248ba74bacc4373b6c5e395fa1140853ef","/QUICK-INSTALL/.git/hooks/pre-applypatch.sample":"efd041617b404639750884bd01917d80c6ec9917e3021e448a1386a237184a36","/QUICK-INSTALL/.git/hooks/post-update.sample":"4545774e0eba6264d25197fec3cc1520bfd61d16bf6b417b7b1566460ebc28ec","/QUICK-INSTALL/.git/hooks/fsmonitor-watchman.sample":"7be41ceb43aa45424c8db847f44a7340e790ef8d50a9799d36761a5bae7afae7","/QUICK-INSTALL/.git/hooks/commit-msg.sample":"2e1e33302155d275a43f4b18dadd9d38ae5f64f416ba028e1e6632a3e0f9e620","/QUICK-INSTALL/.git/hooks/applypatch-msg.sample":"e989aeea500fde675ea8ee009c4cf25aae7abbf4dd02c15b04cb8c85404dbca3","/images/wifi-network-setup.webp":"19f72c81bb50e9715771295e2d2eb6513b6712ec51490ac2a7839eaeefaf3218","/images/router-before.png":"8b94f9a2c73135fc9a85fc84951bfffe9af7b3e78e3ea2ca5a0f607a9c33c194","/images/router-after.png":"1807682b3e28dac4ae1082e389c2e7f93e7202a141ec3a2bc85e3d935cb8aa61","/images/pc-before.png":"f6da0b5f1a3082f7249e21e8368824f15af23f771607e762152eab7a60959f8d","/images/pc-after.png":"44c8f31fdd9b40eb9d740aed01827f1f3f6120bd56da868b33311ddda16ffcff","/images/computer-upgrade-repair.webp":"de40d1db56c93f1ff3a0457de3501dbd29ba0e7e353dffc976d7a3ce425f422a","/images/cctv-installation.webp":"773ccc801d05995dcf39ed7ec11723c7d1c5b55829a89e136aab0ac284b43fe6"}}
+[debug] [2026-12-09T16:22:31.709Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/quick-install-17059/sites/quick-install-17059/versions/6bfe40cedd01300e:populateFiles 200
+[debug] [2026-12-09T16:22:31.711Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/quick-install-17059/sites/quick-install-17059/versions/6bfe40cedd01300e:populateFiles {"uploadUrl":"https://upload-firebasehosting.googleapis.com/upload/sites/quick-install-17059/versions/6bfe40cedd01300e/files"}
+[debug] [2026-12-09T16:22:31.713Z] [hosting][populate queue][FINAL] {"max":1844,"min":1844,"avg":1844,"active":0,"complete":1,"success":1,"errored":0,"retried":0,"total":1,"elapsed":1845}
+[debug] [2026-12-09T16:22:31.714Z] [hosting] uploads queued: 0
+[debug] [2026-12-09T16:22:31.715Z] [hosting][upload queue][FINAL] {"max":0,"min":9999999999,"avg":0,"active":0,"complete":0,"success":0,"errored":0,"retried":0,"total":0,"elapsed":1796833351715}
+[info] i  hosting: upload complete 
+[info] +  hosting[quick-install-17059]: file upload complete 
+[debug] [2026-12-09T16:22:31.720Z] [hosting] deploy completed after 2074ms
+[debug] [2026-12-09T16:22:31.727Z] [
+  {
+    "config": {
+      "public": ".",
+      "ignore": [
+        "firebase.json",
+        ".firebaserc",
+        "**/.*",
+        "**/node_modules/**",
+        "functions/**",
+        "README.txt"
+      ],
+      "cleanUrls": true,
+      "headers": [
+        {
+          "source": "**",
+          "headers": [
+            {
+              "key": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "key": "Referrer-Policy",
+              "value": "strict-origin-when-cross-origin"
+            },
+            {
+              "key": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            }
+          ]
+        }
+      ],
+      "site": "quick-install-17059"
+    },
+    "version": "projects/quick-install-17059/sites/quick-install-17059/versions/6bfe40cedd01300e"
+  }
+]
+[info] i  hosting[quick-install-17059]: finalizing version... 
+[debug] [2026-12-09T16:22:31.746Z] Checked if tokens are valid: true, expires at: 1796836188868
+[debug] [2026-12-09T16:22:31.748Z] Checked if tokens are valid: true, expires at: 1796836188868
+[debug] [2026-12-09T16:22:31.750Z] >>> [apiv2][query] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/quick-install-17059/sites/quick-install-17059/versions/6bfe40cedd01300e updateMask=status%2Cconfig
+[debug] [2026-12-09T16:22:31.751Z] >>> [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/quick-install-17059/sites/quick-install-17059/versions/6bfe40cedd01300e {"status":"FINALIZED","config":{"headers":[{"glob":"**","headers":{"X-Content-Type-Options":"nosniff","Referrer-Policy":"strict-origin-when-cross-origin","X-Frame-Options":"SAMEORIGIN"}}],"cleanUrls":true}}
+[debug] [2026-12-09T16:22:34.530Z] <<< [apiv2][status] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/quick-install-17059/sites/quick-install-17059/versions/6bfe40cedd01300e 200
+[debug] [2026-12-09T16:22:34.532Z] <<< [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/quick-install-17059/sites/quick-install-17059/versions/6bfe40cedd01300e {"name":"projects/quick-install-17059/sites/quick-install-17059/versions/6bfe40cedd01300e","status":"FINALIZED","config":{"headers":[{"headers":{"Referrer-Policy":"strict-origin-when-cross-origin","X-Frame-Options":"SAMEORIGIN","X-Content-Type-Options":"nosniff"},"glob":"**"}],"cleanUrls":true},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-12-09T16:22:28.050837Z","createUser":{"email":"secreatmilitary@gmail.com"},"finalizeTime":"2026-12-09T16:22:33.273102Z","finalizeUser":{"email":"secreatmilitary@gmail.com"}}
+[debug] [2026-12-09T16:22:34.534Z] [hosting] finalized version for quick-install-17059:[object Object]
+[info] +  hosting[quick-install-17059]: version finalized 
+[info] i  hosting[quick-install-17059]: releasing new version... 
+[debug] [2026-12-09T16:22:34.540Z] Checked if tokens are valid: true, expires at: 1796836188868
+[debug] [2026-12-09T16:22:34.547Z] Checked if tokens are valid: true, expires at: 1796836188868
+[debug] [2026-12-09T16:22:34.552Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/quick-install-17059/sites/quick-install-17059/channels/live/releases versionName=projects%2Fquick-install-17059%2Fsites%2Fquick-install-17059%2Fversions%2F6bfe40cedd01300e
+[debug] [2026-12-09T16:22:34.559Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/quick-install-17059/sites/quick-install-17059/channels/live/releases {}
+[debug] [2026-12-09T16:22:37.205Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/quick-install-17059/sites/quick-install-17059/channels/live/releases 200

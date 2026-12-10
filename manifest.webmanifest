@@ -1,0 +1,17 @@
+{
+  "id": "/",
+  "name": "QUICK INSTALL",
+  "short_name": "QUICK INSTALL",
+  "description": "QUICK INSTALL - IT, computer repair, CCTV and Wi-Fi services in Rwanda.",
+  "lang": "rw",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#07111f",
+  "theme_color": "#07111f",
+  "icons": [
+    {"src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}

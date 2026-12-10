@@ -18,6 +18,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/icon-192.png">
 </head>
 <body>
   <div class="top-line"></div>
@@ -271,6 +273,7 @@
   </section>
   <footer class="footer"><div class="container footer-inner"><a class="footer-brand" href="#home">QUICK <em>INSTALL</em></a><p>© <span id="year"></span> QUICK INSTALL. WE INSTALL, YOU ENJOY.</p><a href="#home" class="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a></div></footer>
   <a class="whatsapp-float" href="https://wa.me/250785334020" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  <button id="qiInstallApp" type="button" hidden style="position:fixed;left:16px;bottom:20px;z-index:9998;border:0;border-radius:999px;padding:12px 16px;background:#d6ad55;color:#07111f;font-weight:800;box-shadow:0 8px 24px #0004;cursor:pointer"><i class="fa-solid fa-download"></i> Install App</button>
   <div id="google_translate_element" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"></div>
   <script>
     window.googleTranslateElementInit = function () {
@@ -286,5 +289,6 @@
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
   <script src="firebase-config.js"></script>
   <script src="script.js"></script>
+  <script src="pwa-install.js"></script>
 </body>
 </html>

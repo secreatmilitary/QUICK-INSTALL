@@ -79,3 +79,22 @@ TESTING CHECKLIST
 
 This package has been checked for JavaScript syntax and HTML structure. It has
 not been deployed to or live-tested against your Firebase project from here.
+
+INSTALLABLE PHONE APP (PWA)
+---------------------------
+This website now includes Progressive Web App support.
+After deploying the updated files to Firebase Hosting (HTTPS):
+- Android/Chrome: open the website and tap the Install App button, or Chrome menu > Install app.
+- iPhone/iPad: open the website in Safari > Share > Add to Home Screen > Add.
+The app icon and standalone app window will appear on the phone home screen.
+The public homepage and selected images are cached for basic offline viewing.
+Bookings, reviews, WhatsApp, maps, translation and Firebase dashboard actions
+still require an internet connection. Admin dashboard remains available at
+/admin.html and should be used online.
+
+PWA DEPLOYMENT
+--------------
+Run the existing Firebase Hosting deployment command after extracting this ZIP:
+  firebase use quick-install-17059
+  firebase deploy --only hosting
+The site must be served over HTTPS for phone installation and service workers.
